@@ -1,5 +1,6 @@
 import { Suspense } from "react";
 import type { Metadata } from "next";
+import Script from "next/script";
 import { AuthProvider } from "@/components/auth/AuthProvider";
 import { MotionEngine } from "@/components/motion/MotionEngine";
 import { switzer } from "@/app/fonts";
@@ -41,10 +42,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${switzer.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <head>
-        <script dangerouslySetInnerHTML={{ __html: flagsScript }} />
-      </head>
       <body className="min-h-full flex flex-col">
+        <Script id="motion-flags" strategy="beforeInteractive">
+          {flagsScript}
+        </Script>
         <a className="skip-link" href="#main">
           Skip to content
         </a>

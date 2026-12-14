@@ -17,6 +17,7 @@ function formatDate(iso: string, locale: Locale): string {
     year: "numeric",
     month: "short",
     day: "numeric",
+    timeZone: "UTC",
   });
 }
 
