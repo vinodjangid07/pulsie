@@ -15,6 +15,7 @@
 
 # next.js
 /.next/
+/.next-qa/
 /out/
 
 # production
@@ -23,6 +24,14 @@
 # misc
 .DS_Store
 *.pem
+
+# local planning & design docs
+design.md
+plan.md
+
+# firebase rules & service account keys
+firestore.rules
+*firebase-adminsdk*.json
 
 # debug
 npm-debug.log*
