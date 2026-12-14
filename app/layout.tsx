@@ -6,7 +6,8 @@ import { MotionEngine } from "@/components/motion/MotionEngine";
 import { switzer } from "@/app/fonts";
 import "./globals.css";
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://pulsie.netlify.app";
+const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://pulsie.vinodjangid.site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -16,9 +17,20 @@ export const metadata: Metadata = {
   },
   description:
     "A compact QR tag for your helmet, phone case, or wallet that shows responders your blood group, allergies, and contacts in their own language.",
+  keywords: [
+    "emergency QR tag",
+    "medical ID QR sticker",
+    "helmet SOS sticker",
+    "ICE emergency card",
+    "blood group QR",
+    "Pulsie SOS Tag",
+  ],
+  authors: [{ name: "Vinod Jangid", url: "https://github.com/vinodjangid07" }],
   alternates: { canonical: "./" },
   openGraph: {
     type: "website",
+    url: siteUrl,
+    locale: "en_US",
     siteName: "Pulsie SOS Tag",
     title: "Pulsie SOS Tag | Emergency Medical QR Sticker",
     description:
